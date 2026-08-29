@@ -1,17 +1,8 @@
 <?php
 
-$conn = mysqli_connect(
-    "localhost",
-    "root",
-    "",
-    "portfolio_db"
-);
+require 'koneksi.php';
 
-if(!$conn){
-    die("Koneksi Gagal : ".mysqli_connect_error());
-}
-
-$result=mysqli_query($conn,"
+$result = mysqli_query($conn, "
 SELECT
 nama,
 level,
@@ -21,10 +12,10 @@ ORDER BY xp DESC
 LIMIT 10
 ");
 
-$data=[];
+$data = [];
 
-while($row=mysqli_fetch_assoc($result)){
-    $data[]=$row;
+while ($row = mysqli_fetch_assoc($result)) {
+    $data[] = $row;
 }
 
 header("Content-Type: application/json");

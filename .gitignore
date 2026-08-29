@@ -1,0 +1,44 @@
+# Environment & credentials
+.env
+.env.backup
+.env.local
+.env.*.local
+
+# Database dumps / backups (kecuali leaderboard.sql sebagai skema awal)
+*.sql.gz
+*.sql.bak
+dump.sql
+
+# Editor & IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Logs & Temporary files
+*.log
+error_log
+php_errors.log
+tmp/
+temp/
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Dependencies (jika nanti menggunakan Composer / NPM)
+/vendor/
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
