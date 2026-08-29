@@ -1,34 +1,30 @@
 <?php
 
-$conn = mysqli_connect(
-    "localhost",
-    "root",
-    "",
-    "portfolio_db"
-);
+require 'koneksi.php';
 
-$data=json_decode(file_get_contents("php://input"),true);
+header("Content-Type: application/json");
 
-$lama=mysqli_real_escape_string($conn,$data["lama"]);
-$baru=mysqli_real_escape_string($conn,$data["baru"]);
+$data = json_decode(file_get_contents("php://input"), true);
 
-$cek=mysqli_query($conn,"
+$lama = mysqli_real_escape_string($conn, $data["lama"]);
+$baru = mysqli_real_escape_string($conn, $data["baru"]);
+
+$cek = mysqli_query($conn, "
 SELECT id
 FROM leaderboard
 WHERE nama='$baru'
 ");
 
-if(mysqli_num_rows($cek)>0){
+if (mysqli_num_rows($cek) > 0) {
 
     echo json_encode([
-        "status"=>"exists"
+        "status" => "exists"
     ]);
 
     exit;
-
 }
 
-mysqli_query($conn,"
+mysqli_query($conn, "
 UPDATE leaderboard
 SET
     nama='$baru',
@@ -37,5 +33,5 @@ WHERE nama='$lama'
 ");
 
 echo json_encode([
-    "status"=>"success"
+    "status" => "success"
 ]);

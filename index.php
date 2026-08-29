@@ -1,125 +1,126 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Hafalan Hero 30 Juz</title>
+    <title>Hafalan Hero 30 Juz</title>
 
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
 
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#0F6B3A">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0F6B3A">
 
-<link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
 </head>
 
 
 <body>
 
 
-<header>
+    <header>
 
-<h1>
-📖 HAFALAN HERO
-</h1>
+        <h1>
+            📖 HAFALAN HERO
+        </h1>
 
 
-<div class="stats">
+        <div class="stats">
 
-👤
-<span id="playerName">
-Loading...
-</span>
+            👤
+            <span id="playerName">
+                Loading...
+            </span>
 
-&nbsp;&nbsp;
+            &nbsp;&nbsp;
 
-⭐ XP :
-<span id="xp">0</span>
+            ⭐ XP :
+            <span id="xp">0</span>
 
-&nbsp;&nbsp;
+            &nbsp;&nbsp;
 
-🔥 LEVEL :
-<span id="level">1</span>
+            🔥 LEVEL :
+            <span id="level">1</span>
 
-</div>
+        </div>
 
 
-</header>
+    </header>
 
 
 
 
-<main>
+    <main>
 
 
-<!-- HERO -->
+        <!-- HERO -->
 
-<section class="hero">
+        <section class="hero">
 
 
-<div class="character">
+            <div class="character">
 
-<img src="hero.png" 
-id="heroImage"
-alt="Hero">
+                <img src="hero.png"
+                    id="heroImage"
+                    alt="Hero">
 
-</div>
+            </div>
 
 
 
-<div class="bubble">
+            <div class="bubble">
 
-<p id="heroMessage">
+                <p id="heroMessage">
 
-Halo Hero!
-Siap menaklukkan 30 Juz?
+                    Halo Hero!
+                    Siap menaklukkan 30 Juz?
 
-</p>
+                </p>
 
-</div>
+            </div>
 
 
-</section>
+        </section>
 
 
 
 
 
-<!-- PROGRESS -->
+        <!-- PROGRESS -->
 
 
-<section class="progress">
+        <section class="progress">
 
 
-<h2>
-🏆 Progress Hafalan
-</h2>
+            <h2>
+                🏆 Progress Hafalan
+            </h2>
 
 
-<div class="bar">
+            <div class="bar">
 
-<div id="progressBar"></div>
+                <div id="progressBar"></div>
 
-</div>
+            </div>
 
 
-<p>
+            <p>
 
-Juz selesai:
-<span id="juzDone">
-0
-</span>
-/
-30
+                Juz selesai:
+                <span id="juzDone">
+                    0
+                </span>
+                /
+                30
 
-</p>
+            </p>
 
 
-</section>
+        </section>
 
 
 
@@ -127,542 +128,539 @@ Juz selesai:
 
 
 
-<!-- MAP -->
+        <!-- MAP -->
 
 
-<section class="map-section">
+        <section class="map-section">
 
 
-<h3>📖 Mode Belajar</h3>
+            <h3>📖 Mode Belajar</h3>
 
-<div class="surah-picker">
+            <div class="surah-picker">
 
-    <label for="surahSelect">
-        📖 Pilih Surah
-    </label>
+                <label for="surahSelect">
+                    📖 Pilih Surah
+                </label>
 
 
-    <select id="surahSelect">
+                <select id="surahSelect">
 
-        <option value="">
-            🌙 -- Pilih Surah -- 🌙
-        </option>
+                    <option value="">
+                        🌙 -- Pilih Surah -- 🌙
+                    </option>
 
-    </select>
+                </select>
 
 
-</div>
+            </div>
 
-<button id="gantiNama">
-✏️ Ganti Nama
-</button>
+            <button id="gantiNama">
+                ✏️ Ganti Nama
+            </button>
 
-<button onclick="openDonasi()">
+            <button onclick="openDonasi()">
 
-💚 Donasi
+                💚 Donasi
 
-</button>
+            </button>
 
-<button id="btnSurah">
+            <button id="btnSurah">
 
-📖 Buka Surah
+                📖 Buka Surah
 
-</button>
+            </button>
 
-<button id="btnCloseSurah">
+            <button id="btnCloseSurah">
 
-❌ Tutup Surah
+                ❌ Tutup Surah
 
-</button>
+            </button>
 
-<div id="hasilSurah" style="display:none;"></div>
+            <div id="hasilSurah" style="display:none;"></div>
 
 
 
-<!-- MODE MURAJAAH -->
-<div class="murajaah-box">
+            <!-- MODE MURAJAAH -->
+            <div class="murajaah-box">
 
-    <h3>🎧 Mode Muraja'ah</h3>
+                <h3>🎧 Mode Muraja'ah</h3>
 
-    <label>Mode Muraja'ah</label>
+                <label>Mode Muraja'ah</label>
 
-    <select id="murajaahMode">
+                <select id="murajaahMode">
 
-    <option value="surah">
-    📖 Berdasarkan Surah
-    </option>
+                    <option value="surah">
+                        📖 Berdasarkan Surah
+                    </option>
 
-    <option value="juz">
-    🏆 Berdasarkan Juz
-    </option>
+                    <option value="juz">
+                        🏆 Berdasarkan Juz
+                    </option>
 
-    </select>
+                </select>
 
-    
 
 
-    <div id="murajaahSurahBox">
 
-    <label>Surah</label>
+                <div id="murajaahSurahBox">
 
-    <select id="murajaahSurah">
+                    <label>Surah</label>
 
-    <option value="">
-    -- Pilih Surah --
-    </option>
-    
+                    <select id="murajaahSurah">
 
-    </select>
-    
+                        <option value="">
+                            -- Pilih Surah --
+                        </option>
 
-    </div>
 
-    
+                    </select>
 
 
+                </div>
 
-    <div id="murajaahJuzBox" style="display:none">
 
 
-    <label>Juz</label>
 
-    <select id="murajaahJuz">
 
-    <option value="">
-    -- Pilih Juz --
-    </option>
+                <div id="murajaahJuzBox" style="display:none">
 
 
-    </select>
+                    <label>Juz</label>
 
+                    <select id="murajaahJuz">
 
-    </div>
+                        <option value="">
+                            -- Pilih Juz --
+                        </option>
 
-    <br>
 
-    <div id="ayatRangeBox">
+                    </select>
 
-    <label>Ayat Mulai</label>
 
-    <input
-    id="murajaahMulai"
-    type="number"
-    value="1">
+                </div>
 
+                <br>
 
-    <label>Ayat Akhir</label>
+                <div id="ayatRangeBox">
 
-    <input
-    id="murajaahAkhir"
-    type="number"
-    value="1">
+                    <label>Ayat Mulai</label>
 
-    </div>
+                    <input
+                        id="murajaahMulai"
+                        type="number"
+                        value="1">
 
-    <br>
 
-    <label>Jumlah Pengulangan</label>
-    <input
-        id="murajaahRepeat"
-        type="number"
-        value="5"
-        min="1">
+                    <label>Ayat Akhir</label>
 
-    <br>
+                    <input
+                        id="murajaahAkhir"
+                        type="number"
+                        value="1">
 
-    <label>Qari</label>
+                </div>
 
-    <select id="qariSelect">
-         <option>Memuat daftar qari...</option>
-    </select>
+                <br>
 
-    <br><br>
+                <label>Jumlah Pengulangan</label>
+                <input
+                    id="murajaahRepeat"
+                    type="number"
+                    value="5"
+                    min="1">
 
-    <label>
-    🎚️ Kecepatan Bacaan
-    </label>
+                <br>
 
-    <input 
-    type="range"
-    id="speedAudio"
-    min="0.5"
-    max="2.5"
-    step="0.1"
-    value="1">
+                <label>Qari</label>
 
-    <span id="speedValue">
-    1x
-    </span>
+                <select id="qariSelect">
+                    <option>Memuat daftar qari...</option>
+                </select>
 
-    <br><br>
+                <br><br>
 
-    <button id="btnMurajaah">
-        ▶ Mulai Muraja'ah
-    </button>
+                <label>
+                    🎚️ Kecepatan Bacaan
+                </label>
 
-    <button id="stopMurajaah">
-        ⏹ Stop
-    </button>
+                <input
+                    type="range"
+                    id="speedAudio"
+                    min="0.5"
+                    max="2.5"
+                    step="0.1"
+                    value="1">
 
-    <p id="statusMurajaah"></p>
+                <span id="speedValue">
+                    1x
+                </span>
 
-    <audio
-        id="audioMurajaah"
-        controls>
-    </audio>
+                <br><br>
 
-</div>
+                <button id="btnMurajaah">
+                    ▶ Mulai Muraja'ah
+                </button>
 
+                <button id="stopMurajaah">
+                    ⏹ Stop
+                </button>
 
+                <p id="statusMurajaah"></p>
 
-<hr>
+                <audio
+                    id="audioMurajaah"
+                    controls>
+                </audio>
 
-<h3>
+            </div>
 
-🎮 Mode Quiz
 
-</h3>
 
-<button id="btnQuizJuz">
+            <hr>
 
-📚 Quiz Berdasarkan Juz
+            <h3>
 
-</button>
+                🎮 Mode Quiz
 
-<button id="btnQuizSurah">
+            </h3>
 
-📖 Quiz Berdasarkan Surah
+            <button id="btnQuizJuz">
 
-</button>
+                📚 Quiz Berdasarkan Juz
 
-<button id="btnQuizArti">
-🌎 Quiz Arti Ayat
-</button>
+            </button>
 
-<button id="btnQuizNomor">
-🔢 Quiz Nomor Ayat
-</button>
+            <button id="btnQuizSurah">
 
-<button id="btnQuizTebakSurah">
-📖 Quiz Tebak Surah
-</button>
+                📖 Quiz Berdasarkan Surah
 
+            </button>
 
+            <button id="btnQuizArti">
+                🌎 Quiz Arti Ayat
+            </button>
 
+            <button id="btnQuizNomor">
+                🔢 Quiz Nomor Ayat
+            </button>
 
+            <button id="btnQuizTebakSurah">
+                📖 Quiz Tebak Surah
+            </button>
 
-<div class="hero-player">
 
 
-<img src="hero.png">
 
 
-<span id="heroText">
+            <div class="hero-player">
 
-Mulai perjalanan!
 
-</span>
+                <img src="hero.png">
 
 
-</div>
+                <span id="heroText">
 
+                    Mulai perjalanan!
 
+                </span>
 
 
-<div id="juzList">
+            </div>
 
-</div>
 
 
 
-</section>
+            <div id="juzList">
 
+            </div>
 
 
 
+        </section>
 
 
 
 
-<!-- BADGE -->
 
 
-<section class="badge-section">
 
 
-<h2>
-🏅 Badge Hero
-</h2>
+        <!-- BADGE -->
 
 
-<div id="badges">
+        <section class="badge-section">
 
-<span>
-🌱 Pemula
-</span>
 
+            <h2>
+                🏅 Badge Hero
+            </h2>
 
-</div>
 
+            <div id="badges">
 
-</section>
+                <span>
+                    🌱 Pemula
+                </span>
 
 
+            </div>
 
 
+        </section>
 
 
 
 
 
-<!-- QUIZ -->
 
 
-<section class="quiz">
 
 
-<h2>
-📖 Misi Hafalan
-</h2>
+        <!-- QUIZ -->
 
 
+        <section class="quiz">
 
-<div class="mission-card">
 
+            <h2>
+                📖 Misi Hafalan
+            </h2>
 
-<h3 id="surahName">
 
-Memuat Surah...
 
-</h3>
+            <div class="mission-card">
 
 
+                <h3 id="surahName">
 
-<div id="ayatText">
+                    Memuat Surah...
 
-</div>
+                </h3>
 
-<div class="belajar-panel">
 
-<button id="btnBelajar">
-📖 Mode Belajar
-</button>
 
+                <div id="ayatText">
 
-<div id="panelBelajar" style="display:none">
+                </div>
 
+                <div class="belajar-panel">
 
-<h3>Arab</h3>
-<div id="belajarArab"></div>
+                    <button id="btnBelajar">
+                        📖 Mode Belajar
+                    </button>
 
 
-<h3>Latin</h3>
-<div id="belajarLatin"></div>
+                    <div id="panelBelajar" style="display:none">
 
 
-<h3>Terjemahan Indonesia</h3>
-<div id="belajarArti"></div>
+                        <h3>Arab</h3>
+                        <div id="belajarArab"></div>
 
 
-<h3>Audio</h3>
+                        <h3>Latin</h3>
+                        <div id="belajarLatin"></div>
 
-<audio 
-id="audioAyat"
-controls>
-</audio>
 
+                        <h3>Terjemahan Indonesia</h3>
+                        <div id="belajarArti"></div>
 
-</div>
 
-</div>
+                        <h3>Audio</h3>
 
+                        <audio
+                            id="audioAyat"
+                            controls>
+                        </audio>
 
 
-<h3>
+                    </div>
 
-Pilih jawaban yang benar
+                </div>
 
-</h3>
 
 
+                <h3>
 
+                    Pilih jawaban yang benar
 
-<div id="answerBox">
+                </h3>
 
-</div>
 
 
 
+                <div id="answerBox">
 
-<button id="nextBtn">
+                </div>
 
-➡️ Ayat Berikutnya
 
-</button>
 
 
+                <button id="nextBtn">
 
+                    ➡️ Ayat Berikutnya
 
-<p id="result">
+                </button>
 
-</p>
 
 
 
-</div>
+                <p id="result">
 
+                </p>
 
-</section>
 
 
+            </div>
 
 
+        </section>
 
 
 
-</main>
 
 
 
-<!-- =========================
+
+    </main>
+
+
+
+    <!-- =========================
      PAPAN PERINGKAT
 ========================= -->
 
-<section class="leaderboard">
+    <section class="leaderboard">
 
-<h2>🏆 Papan Peringkat Hero</h2>
+        <h2>🏆 Papan Peringkat Hero</h2>
 
-<table class="leaderboard-table">
+        <table class="leaderboard-table">
 
-<thead>
+            <thead>
 
-<tr>
-<th>Peringkat</th>
-<th>Hero</th>
-<th>Level</th>
-<th>XP</th>
-</tr>
+                <tr>
+                    <th>Peringkat</th>
+                    <th>Hero</th>
+                    <th>Level</th>
+                    <th>XP</th>
+                </tr>
 
-</thead>
+            </thead>
 
-<tbody id="leaderboardBody">
+            <tbody id="leaderboardBody">
 
-</tbody>
+            </tbody>
 
-</table>
+        </table>
 
-</section>
+    </section>
 
-<!-- =========================
+    <!-- =========================
      MODAL DONASI HAFALAN HERO
 ========================= -->
 
-<div id="donasiModal" class="hero-modal">
+    <div id="donasiModal" class="hero-modal">
 
 
-<div class="hero-modal-content">
+        <div class="hero-modal-content">
 
 
-<button 
-class="close-modal"
-onclick="closeDonasi()">
+            <button
+                class="close-modal"
+                onclick="closeDonasi()">
 
-❌
+                ❌
 
-</button>
-
-
-
-<h2>
-💚 Dukungan Hafalan Hero
-</h2>
+            </button>
 
 
 
-<p>
-Terima kasih telah menggunakan Hafalan Hero.
-</p>
-
-
-<p>
-Game edukasi ini dibuat untuk membantu belajar,
-menghafal, dan murojaah Al-Qur'an.
-</p>
+            <h2>
+                💚 Dukungan Hafalan Hero
+            </h2>
 
 
 
-<div class="donasi-box">
+            <p>
+                Terima kasih telah menggunakan Hafalan Hero.
+            </p>
 
 
-<h3>
-☕ Dukung Pengembangan
-</h3>
-
-
-<p>
-Semoga menjadi amal jariyah.
-</p>
-
-<p>
-🏦 BNI
-2084225728 - Wildan Zuhairi</p>
-<button 
-onclick="copyDonasi()">
-
-
-📋 Salin Rekening
-
-</button>
-
-
-</div>
+            <p>
+                Game edukasi ini dibuat untuk membantu belajar,
+                menghafal, dan murojaah Al-Qur'an.
+            </p>
 
 
 
-<p id="donasiStatus"></p>
+            <div class="donasi-box">
 
 
-</div>
+                <h3>
+                    ☕ Dukung Pengembangan
+                </h3>
 
 
-</div>
+                <p>
+                    Semoga menjadi amal jariyah.
+                </p>
+
+                <p>
+                    🏦 BNI
+                    2084225728 - Wildan Zuhairi</p>
+                <button
+                    onclick="copyDonasi()">
 
 
-<footer>
+                    📋 Salin Rekening
 
-Hafalan Hero 30 Juz © 2026
-
-</footer>
+                </button>
 
 
-
+            </div>
 
 
 
-<script src="game.js"></script>
+            <p id="donasiStatus"></p>
 
-<script>
 
-if("serviceWorker" in navigator){
+        </div>
 
-window.addEventListener("load",()=>{
 
-navigator.serviceWorker.register("sw.js")
+    </div>
 
-.then(()=>{
 
-console.log("PWA Ready");
+    <footer>
 
-});
+        Hafalan Hero 30 Juz © 2026
 
-});
+    </footer>
 
-}
 
-</script>
+
+
+
+
+    <script src="game.js"></script>
+
+    <script>
+        if ("serviceWorker" in navigator) {
+
+            window.addEventListener("load", () => {
+
+                navigator.serviceWorker.register("sw.js")
+
+                    .then(() => {
+
+                        console.log("PWA Ready");
+
+                    });
+
+            });
+
+        }
+    </script>
 
 </body>
 
 
 </html>
-
